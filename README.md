@@ -40,11 +40,6 @@ I’m passionate about technology, problem-solving, and building impactful proje
 
 ---
 
-## 🚀 Projects  
-- 🎉 **College Vibes** – Campus event management platform with WhatsApp notifications & certificate generation *(Django + SQLite)*  
-- 📘 **Nextera** – AI-powered adaptive learning platform *(Django + SQLite)*  
-- ✅ **To-Do Manager** – Task management app *(Node.js + MongoDB)*  
-
 ---
 
 ## 📈 GitHub Stats  
